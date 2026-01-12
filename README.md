@@ -827,6 +827,21 @@ Security policy, risk management, and regulatory compliance.
 - **The Imitation Game** - Cryptography origins
 - **Zero Days** (Documentary) - Stuxnet story
 
+---
+
+## 📁 Documentation
+
+In-depth guides are available in the [`docs/`](docs/) directory:
+
+| Guide | Description |
+|-------|-------------|
+| [🎯 Career Roadmaps](docs/career-roadmaps.md) | Detailed paths for SOC, Pentester, Cloud Security, GRC |
+| [🏆 Certification Guide](docs/certification-guide.md) | Cost, difficulty, study resources for major certs |
+| [🛠️ Tools & Resources](docs/tools-resources.md) | Comprehensive categorized tool reference (100+ tools) |
+| [💻 Lab Setup Guide](docs/lab-setup-guide.md) | VM, cloud, and Active Directory lab configuration |
+| [🎤 Interview Preparation](docs/interview-prep.md) | Technical and behavioral interview guide |
+| [🚩 CTF Guide](docs/ctf-guide.md) | Getting started with CTF competitions |
+
 [↑ Back to top](#-table-of-contents)
 
 ---
